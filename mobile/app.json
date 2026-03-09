@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "College Portal",
+    "slug": "college-portal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#080818"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": false },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#080818" } },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": ["expo-camera", "expo-barcode-scanner"]
+  }
+}
